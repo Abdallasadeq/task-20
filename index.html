@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+
+    <link rel="stylesheet" href="./style/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>User Management System</h1>
+
+        <!-- Form -->
+
+        <div class="form">
+
+            <input type="text" id="name" placeholder="Enter Name">
+
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add User
+            </button>
+
+        </div>
+
+        <!-- Search -->
+
+        <div class="search">
+
+            <input type="text" id="search" placeholder="Search By Name...">
+
+        </div>
+
+        <!-- Filter Buttons -->
+
+        <div class="filters">
+
+            <button id="showAll">Show All</button>
+
+            <button id="showActive">Active</button>
+
+            <button id="showInactive">Inactive</button>
+
+        </div>
+
+        <!-- Table -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Status</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
