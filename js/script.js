@@ -57,7 +57,7 @@ function render(data) {
 
             </td>
 
-            <td>
+            <td class="actions">
 
                 <button class="edit">
 

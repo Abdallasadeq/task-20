@@ -175,3 +175,101 @@ tbody tr:hover{
     }
 
 }
+
+
+/* ========================= */
+/* Tablet (768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .container{
+        width: 95%;
+        padding: 20px;
+    }
+
+    .form{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form input,
+    .form button{
+        width: 100%;
+    }
+
+    .filters{
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .filters button{
+        flex: 1;
+    }
+
+    table{
+        font-size: 14px;
+    }
+
+    th,
+    td{
+        padding: 10px 6px;
+    }
+
+}
+
+
+/* ========================= */
+/* Mobile (365px) */
+/* ========================= */
+
+@media (max-width: 376px) {
+
+    
+    .container,
+    .table-box,
+    .users-container {
+        width: 100%;
+        overflow: hidden;
+    }
+
+
+    
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+
+    table {
+        width: 600px;
+        min-width: 600px;
+        border-collapse: collapse;
+    }
+
+
+    table th,
+    table td {
+        padding: 12px 10px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+
+    
+    .status {
+        padding: 8px 15px;
+        font-size: 14px;
+        border-radius: 20px;
+    }
+
+
+    
+    .actions button {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+}
